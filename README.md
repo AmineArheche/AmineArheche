@@ -100,7 +100,7 @@ SystemNode node = {
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=AmineArheche&theme=tokyonight&hide_border=true&background=090d16&ring=c084fc&fire=f43f5e&currStreakLabel=38bdf8&cache_bust=20261127v1" width="98%" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=AmineArheche&theme=tokyonight&hide_border=true&background=090d16&ring=c084fc&fire=f43f5e&currStreakLabel=38bdf8&cache_bust=20261128v2" width="98%" alt="GitHub Streak" />
 </p>
 
 </div>
